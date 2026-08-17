@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A.rahman A.rshiid | Software Engineer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b12;
+    color: white;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background: rgba(105, 127, 174, 0.9);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+
+    height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 25px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #00aaff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00aaff;
+}
+
+.nav-btn {
+    padding: 12px 20px;
+    border: 1px solid #00aaff;
+    border-radius: 8px;
+
+    color: #00aaff;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #00aaff;
+    color: white;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    max-width: 1200px;
+    min-height: 100vh;
+
+    margin: auto;
+    padding: 120px 25px 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 60px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-title {
+    color: #00aaff;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #00aaff;
+}
+
+.hero h2 {
+    font-size: 28px;
+    color: #c8c8c8;
+    margin-bottom: 25px;
+}
+
+.hero-text {
+    color: #9da3ae;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+
+    padding: 14px 24px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #00aaff;
+    color: white;
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 1px solid #00aaff;
+    color: #00aaff;
+}
+
+.secondary-btn:hover {
+    background: #00aaff;
+    color: white;
+}
+
+
+/* =========================
+   HERO IMAGE
+========================= */
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-circle {
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    border: 2px solid #00aaff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 0 60px rgba(0, 170, 255, 0.2);
+}
+
+.code-icon {
+    font-size: 80px;
+    color: #00aaff;
+    font-weight: bold;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+    max-width: 1000px;
+    margin: auto;
+
+    padding: 100px 25px;
+}
+
+.section-label {
+    color: #00aaff;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.section h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.about-text {
+    color: #9da3ae;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+}
+
+.skill {
+    padding: 20px;
+
+    text-align: center;
+
+    background: #10151f;
+
+    border: 1px solid #1d2735;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.skill:hover {
+    border-color: #00aaff;
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   EDUCATION
+========================= */
+
+.education-card {
+    background: #10151f;
+
+    border: 1px solid #1d2735;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    max-width: 600px;
+}
+
+.education-card h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.education-card span {
+    color: #00aaff;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #9da3ae;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    padding: 30px;
+
+    border-top: 1px solid #1d2735;
+
+    color: #777;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    .image-circle {
+        width: 250px;
+        height: 250px;
+    }
+
+    .skills-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .nav-btn {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+</style>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                A.R
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-btn">
+                Let's Talk
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="small-title">
+                    HELLO, I'M
+                </p>
+
+                <h1>
+                    A.rahman <span>A.rshiid</span>
+                </h1>
+
+                <h2>
+                    Full-Stack Software Engineer
+                </h2>
+
+                <p class="hero-text">
+                    I build modern web and mobile applications
+                    with clean code, creative design, and modern
+                    technologies.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#skills" class="primary-btn">
+                        Explore My Skills
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/a-rahman-a-rashiid-619595387/"
+                       target="_blank"
+                       class="secondary-btn">
+                        LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <div class="image-circle">
+                    <div class="code-icon">
+                        &lt;/&gt;
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About -->
+        <section id="about" class="section">
+
+            <p class="section-label">ABOUT ME</p>
+
+            <h2>Who I Am</h2>
+
+            <p class="about-text">
+                I am A.rahman A.rshiid, a Software Engineer
+                specializing in Full-Stack Development.
+                I enjoy building modern web and mobile
+                applications and continuously improving mygi
+                technical skills.
+            </p>
+
+        </section>
+
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+
+            <p class="section-label">MY SKILLS</p>
+
+            <h2>Technologies I Work With</h2>
+
+            <div class="skills-container">
+
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">React</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">Python</div>
+                <div class="skill">Flutter</div>
+                <div class="skill">Dart</div>
+                <div class="skill">Firebase</div>
+                <div class="skill">Git & GitHub</div>
+                <div class="skill">SQL</div>
+                <div class="skill">AI</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Education -->
+        <section id="education" class="section">
+
+            <p class="section-label">EDUCATION</p>
+
+            <h2>My Education</h2>
+
+            <div class="education-card">
+
+                <h3>Software Engineering</h3>
+
+                <p>
+                
+                </p>
+
+                <span>
+                    2025 — Present
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact -->
+        <section id="contact" class="section contact">
+
+            <p class="section-label">CONTACT</p>
+
+            <h2>Let's Connect</h2>
+
+            <p>
+                I am currently looking for opportunities
+                to work, learn, and grow as a Software Engineer.
+            </p>
+
+            <a
+                href="https://www.linkedin.com/in/a-rahman-a-rashiid-619595387/"
+                target="_blank"
+                class="primary-btn">
+                Connect on LinkedIn
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 A.rahman A.rshiid. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
